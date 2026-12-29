@@ -187,21 +187,21 @@ class JuegoHormiga(Widget):
         self.enemigos = []
 
         # --- CARGA DE AUDIO ---
-        self.musica_fondo = SoundLoader.load('sonidos/musica_fondo.wav')
+        self.musica_fondo = SoundLoader.load('musica_fondo.wav')
         if self.musica_fondo:
             self.musica_fondo.loop = True
             self.musica_fondo.volume = 0.45
             self.musica_fondo.play()
 
-        self.sonido_salto = SoundLoader.load('sonidos/salto.wav')
+        self.sonido_salto = SoundLoader.load('salto.wav')
         if self.sonido_salto:
             self.sonido_salto.volume = 0.8
 
-        self.sonido_golpe = SoundLoader.load('sonidos/golpe.wav')
+        self.sonido_golpe = SoundLoader.load('golpe.wav')
         if self.sonido_golpe:
             self.sonido_golpe.volume = 0.85
 
-        self.sonido_gameover = SoundLoader.load('sonidos/gameover.wav')
+        self.sonido_gameover = SoundLoader.load('gameover.wav')
         if self.sonido_gameover:
             self.sonido_gameover.volume = 0.9
         # ----------------------
