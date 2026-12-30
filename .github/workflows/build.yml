@@ -19,7 +19,7 @@ jobs:
 
       - name: Install Buildozer and Cython
         run: |
-          pip install buildozer cython==0.29.36
+          pip install git+https://github.com cython==0.29.36
 
       - name: Build APK
         run: |
